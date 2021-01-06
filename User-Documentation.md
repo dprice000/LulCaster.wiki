@@ -3,13 +3,13 @@ The goal of this document is to explain the basics of how to interact with the L
 ## Game Presets
 A game preset consists of a preset name and a process name. The preset name is just a name used to help the user find their presets. The process name is extremely sensitive and must be the name of the process found in the Task Manager(Ctrl+Shift+Esc).
 
-##Importing/Exporting Regions
+## Importing/Exporting Regions
 To allow presets to be easier to share, You can save off a copy of your preset and send it to a friend. To do this click the "File->Presets->Import/Export". 
 
-###Importing
+### Importing
 To import you will be asked for a new preset name in order to allow the user to give it their own unique name.
 
-###Exporting
+### Exporting
 To Export, a preset must be selected. The user will then be asked where the file should be saved.
 
 ## Screen Regions
